@@ -1,0 +1,7 @@
+node_modules/
+.env
+.next/
+backend/uploads/
+dist/
+coverage/
+*.log
